@@ -53,12 +53,12 @@
 ### 📂 Мои проекты  
 Взгляните на все ваши проекты в одном месте:  
 
-![Проекты](https://github.com/user-attachments/assets/a8002e9d-078a-4c8e-9607-88082c37520b)  
+![image](https://github.com/user-attachments/assets/9c82e14d-392f-4af1-aaf9-ef281f1d79d4) 
 
 ### ✅ Мои задачи  
 Контролируйте выполнение с цветовыми индикаторами:  
 
-![Задачи](https://github.com/user-attachments/assets/5533b2cb-0b52-476b-aeef-539a9b73e269)  
+![image](https://github.com/user-attachments/assets/f15ccd10-aa20-40a0-89a3-42ab13782284)  
 
 ### ⚙️ Админ-панель  
 Полный контроль для администраторов:  
